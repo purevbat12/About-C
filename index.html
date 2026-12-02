@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width">
+        <meta charset="UTF-8">
+        <title>Our Website</title>
+        <link rel="stylesheet" href="./CSS/style.css">
+    </head>
+    <body>
+        <header>
+            <h1>About C</h1>
+        </header>
+        <nav>
+            <a href="#">Home</a>
+            <a href="./about.html">About Us</a>
+        </nav>
+        <hr>
+        <p>This is a short introduction to some C language's keywords.</p>
+        <main>
+            <div id="code">
+                <div>
+                    <p>Code:</p>
+                    <pre>
+    //includes
+    #include &lt;stdio.h&gt;
+    #include &lt;stdbool.h&gt;
+
+    //function
+    int add(int a, int b){
+        return a + b;
+    }
+    int main(void){
+        //printf()
+        printf("Hello C!\n");
+
+        //varaibles
+        int integerNumber = 10;
+        printf("integerNumber = %d\n", integerNumber);
+        integerNumber = 11;
+        printf("After reassigning, integerNumber = %d\n", integerNumber);
+
+        //other data types
+        double decimalNumber = 1.5;
+        char character = 'a';
+        char string[] = "Guten morgen!";
+        bool boolean = true;
+        printf("decimalNumber = %.1f,   character = %c,   string = %s,   boolean = %d\n", decimalNumber, character, string, boolean);
+
+        //array
+        int arr[] = {1, 2, 3, 4};
+        printf("The first element arr[0] = %d and the last arr[3] = %d\n", arr[0], arr[3]);
+        
+        //arithmetic operations
+        int a = 30, b = 20, c = 50;
+        int math = 2 * (a + b) / c - 10;
+        printf("2 * (a + b) / c - 10 = 2 * (%d + %d) / %d - 10 = %d\n", a, b, c, math);
+
+        //conditionals
+        boolean = false;
+        if(boolean){
+            printf("True\n");
+        }
+        else{
+            printf("False\n");
+        }
+        int Σ = -1;
+        if(Σ < 0){
+            printf("Σ is a negative number.\n");
+        }
+        else if(Σ == 0){
+            printf("Σ is neither a negative nor a positive number.\n");
+        }
+        else{
+            printf("Σ is a positive number.\n");
+        }
+
+        //loops
+        for(int i = 0; i < integerNumber; i++){
+            printf("%d ", i);
+        }
+        printf("\n");
+        for(int i = 0; i < 3; i++){
+            printf("arr[%d] = %d\n", i, arr[i]);
+        }
+        boolean = true;
+        while(boolean){
+            printf("%d ", integerNumber);
+            integerNumber--;
+            if(integerNumber == 0){
+                boolean = false;
+            }
+        }
+        printf("\n");
+
+        //function call
+        printf("add(%d, %d) = %d\n", a, b, add(a, b));
+
+        //pointers and memory address
+        int *pintegerNumber = &integerNumber;
+        *pintegerNumber = 40;
+        printf("memory address of integerNumber = %p and the new value at that address = %d\n", pintegerNumber, *pintegerNumber);
+
+        return 0;
+    }
+                    </pre>
+                </div>
+                <div>
+                    <p>Output:</p>
+                    <pre>
+    Hello C!
+    integerNumber = 10
+    After reassigning, integerNumber = 11
+    decimalNumber = 1.5,   character = a,   string = Guten morgen!,   boolean = 1
+    2 * (a + b) / c - 10 = 2 * (30 + 20) / 50 - 10 = -8
+    boolean is False
+    Σ is a negative number.
+    0 1 2 3 4 5 6 7 8 9 10 
+    11 10 9 8 7 6 5 4 3 2 1 
+    add(30, 20) = 50
+    memory address of integerNumber = 0x7ffc094f074c and the value at that address = 40 
+                    </pre>
+                </div>
+            </div>
+            <div>
+                <p>Here the list of concepts are as follows:</p>
+                <table>
+                    <tr>
+                        <th>Concepts</th>
+                        <th>Purpose</th>
+                        <th>When to use</th>
+                    </tr>
+                    <tr>
+                        <td>print function</td>
+                        <td>A function for printing string to the output stream.</td>
+                        <td>Used whenever in need of clarification and analyzing step by step testing.</td>
+                    </tr>
+                    <tr>
+                        <td>variables</td>
+                        <td>An imperative feature of any programming language that let's developers store and assign values to labels for later use.</td>
+                        <td>Used for many situations where a program needs to store and reuse a value.</td>
+                    </tr>
+                    <tr>
+                        <td>arrays</td>
+                        <td>A non primitive data type which can store multiple values under one label.</td>
+                        <td>Used for storing list of data points or when creating individual variables for many data not efficient.</td>
+                    </tr>
+                    <tr>
+                        <td>arithmetic operations</td>
+                        <td>A basic arithmetic operations letting you calculate and compute, also an integral part of a programming language.</td>
+                        <td>Whenever a numeric calculations are demanded.</td>
+                    </tr>
+                    <tr>
+                        <td>conditionals</td>
+                        <td>Conditionals are essentially logic gates where an input booleans reach an output boolean value essentially making a choice.</td>
+                        <td>Often used when output of the program needs to be dependent on input values.</td>
+                    </tr>
+                    <tr>
+                        <td>loops</td>
+                        <td>Loops of for and while types repeat a function as long as a condition is met and ends when the condition is false.</td>
+                        <td>Used for iterative processing like processing an array.</td>
+                    </tr>
+                    <tr>
+                        <td>functions</td>
+                        <td>Function is a block of code under one label like variable and can be called whenever with differing arguments. The int main() is the main function that every C program starts from in C and creating other functions are called inside main function.</td>
+                        <td>Used whenever you want to compartmentalize your code in groups so that you don't have to write the same block of codes everytime you need to do that exact same sequence of codes.</td>
+                    </tr>
+                    <tr>
+                        <td>pointers</td>
+                        <td>Pointers are in basic terms arrows that point towards an occupied memory address with data.</td>
+                        <td>Useful in cases where you need the pointer to a value instead of the value itself because sometimes the location of the variable in memory is more important than the value.</td>
+                    </tr>
+                </table>
+            </div>
+        </main>
+    </body>
+</html>
