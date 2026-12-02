@@ -44,8 +44,13 @@ a[href="#"] {
 header {
     display: flex;
     justify-content: center;
+    align-items: center;
+    gap: 10px;
 }
-p {
+header > p {
+    font-size: 15px;
+}
+p, span {
     font-size: 20px;
 }
 table, th, td {
@@ -57,4 +62,8 @@ th, td {
 main {
     display: flex;
     flex-direction: column;
+}
+img {
+    width: 43pxpx;
+    height: 53px;
 }
